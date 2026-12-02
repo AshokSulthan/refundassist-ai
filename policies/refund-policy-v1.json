@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "fictional": true,
+  "policies": {
+    "REF-001": "Unopened standard products are eligible for a full refund within 30 calendar days of delivery.",
+    "REF-002": "Opened products are not eligible for refunds unless defective.",
+    "REF-003": "Verified defective products are eligible for a refund within 60 calendar days of delivery.",
+    "REF-004": "Clearance products are final sale and non-refundable.",
+    "REF-005": "Delivery date, product category, product condition, and relevant defect verification must be established before eligibility is determined."
+  },
+  "precedence": "No precedence rule exists between REF-003 and REF-004. Escalate when both apply."
+}
